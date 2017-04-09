@@ -12,6 +12,6 @@ CrateToM3U supports:
 * removing a prefix/substring from the audio file paths stored in the `.m3u` files
 * replacing all `/`s in the audio file paths by  `\`s 
 
-#Contents
+# Contents
 
 More detailed pages describing the various options and giving practical usage examples are under construction -- check  back soon...
