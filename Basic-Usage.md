@@ -1,6 +1,6 @@
 # Basic usage
 For all examples, we use this very simple crate structure:
-
+![example crates screenshot](https://raw.githubusercontent.com/wiki/MartinHH/CrateToM3U/example_crates.png)
 
 ## Directory mode
 
