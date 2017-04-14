@@ -1,8 +1,7 @@
-# Basic usage
 For all examples, we use this very simple crate structure:
 ![example crates screenshot](https://raw.githubusercontent.com/wiki/MartinHH/CrateToM3U/example_crates.png)
 
-## Directory mode
+# Directory mode
 
 For exporting a full directory of crates, the usage is:
 
@@ -18,7 +17,7 @@ MyMachine:~ user$ cratetom3u ~/Music/_Serato_/Subcrates/ ~/Desktop/Playlists/
 [cratetom3u]: No tracks found in Radio.crate, so no output file was created
 ```
 
-## File mode
+# File mode
 
 For exporting a single `.crate`-file, we have to add the `-f` or `--filemode` option:
 
@@ -31,6 +30,6 @@ MyMachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.
 [cratetom3u]: Wrote 3 tracks to /Users/user/Desktop/MC_EG_Feature.m3u
 ```
 
-## Warning
+# Warning
 
 In most cases, the `.m3u`-files created with the above examples will not work. See further sections for more practical examples.
