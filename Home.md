@@ -14,5 +14,6 @@ CrateToM3U supports:
 
 # Contents
 
+* [[Installation|Installation]]
 * [[Basic usage|Basic usage]]
 * [[Practical examples|Practical examples]]
