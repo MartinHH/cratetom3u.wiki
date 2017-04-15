@@ -32,4 +32,4 @@ mymachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.
 
 # Warning
 
-In most cases, the `.m3u`-files created with the above examples will not work. See the [[Practical Examples|Practical Examples]] page for more practical examples.
+In most cases, the `.m3u`-files created with the above examples will not work. See the [[Practical examples|Practical examples]] page for more practical examples.
