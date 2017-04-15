@@ -1,3 +1,5 @@
+**Please note that CrateToM3U is a command line too - if you're not comfortable working with the command line, it might not be the right tool for you.**
+
 For all examples, we use this very simple crate structure:
 ![example crates screenshot](https://raw.githubusercontent.com/wiki/MartinHH/CrateToM3U/example_crates.png)
 
