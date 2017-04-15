@@ -10,7 +10,7 @@ For exporting a full directory of crates, the usage is:
 So if in our example, we want to export all of our subcrates to `~/Desktop/Playlists`, we can do it like this:
 
 ```
-MyMachine:~ user$ cratetom3u ~/Music/_Serato_/Subcrates/ ~/Desktop/Playlists/
+mymachine:~ user$ cratetom3u ~/Music/_Serato_/Subcrates/ ~/Desktop/Playlists/
 [cratetom3u]: Wrote 3 tracks to Club%%Bangers.m3u
 [cratetom3u]: No tracks found in Club.crate, so no output file was created
 [cratetom3u]: Wrote 3 tracks to Radio%%MC_EG_Feature.m3u
@@ -26,7 +26,7 @@ For exporting a single `.crate`-file, we have to add the `-f` or `--filemode` op
 So if in we want to export just one of the crates onto the desktop, we can do it like this:
 
 ```
-MyMachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.crate ~/Desktop/MC_EG_Feature.m3u
+mymachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.crate ~/Desktop/MC_EG_Feature.m3u
 [cratetom3u]: Wrote 3 tracks to /Users/user/Desktop/MC_EG_Feature.m3u
 ```
 
