@@ -1,3 +1,5 @@
+Here are some practical examples for different use cases:
+
 # Basic OSX example
 
 To export `.crate`-files to `.m3u`-files that can actually be played via Itunes etc, you need to prepend a `/` to the audio file paths in the `.m3u`-files using the `-a`/`--add` option. So for exporting a whole directory, the syntax is:
