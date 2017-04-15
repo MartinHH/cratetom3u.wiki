@@ -1,6 +1,6 @@
 # Basic OSX example
 
-To export all `.crate`-files to `.m3u`-files that can actually be played via Itunes etc, you need to prepend a `/` to the audio file paths in the `.m3u`-files using the `-a`/`--add` option. So for exporting a whole directory, the syntax is:
+To export `.crate`-files to `.m3u`-files that can actually be played via Itunes etc, you need to prepend a `/` to the audio file paths in the `.m3u`-files using the `-a`/`--add` option. So for exporting a whole directory, the syntax is:
 
 `cratetom3u -a / path_to_crate_dir path_to_destination_dir`
 
