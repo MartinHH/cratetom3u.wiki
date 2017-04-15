@@ -23,7 +23,7 @@ For exporting a single `.crate`-file, we have to add the `-f` or `--filemode` op
 
 `cratetom3u -f path_to_crate_file path_to_destination_file`
 
-So if in we want to export just one of the crates onto the desktop, we can do it like this:
+So if we want to export just one of the crates onto the desktop, we can do it like this:
 
 ```
 mymachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.crate ~/Desktop/MC_EG_Feature.m3u
@@ -32,4 +32,4 @@ mymachine:~ user$ cratetom3u -f ~/Music/_Serato_/Subcrates/Radio%%MC_EG_Feature.
 
 # Warning
 
-In most cases, the `.m3u`-files created with the above examples will not work. See further sections for more practical examples.
+In most cases, the `.m3u`-files created with the above examples will not work. See the [[Pracitical Examples|Pracitical Examples]] page for more practical examples.
