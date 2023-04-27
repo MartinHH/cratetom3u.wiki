@@ -8,4 +8,4 @@ If you have [Homebrew](https://brew.sh) installed, you can install CrateToM3U by
 
 # All operating systems: building CrateToM3U via sbt
 
-If you are familiar with [Git](https://git-scm.com/) and [sbt](http://www.scala-sbt.org/), it should not be a problem for you to clone the [repository](https://github.com/MartinHH/CrateToM3U) and just build the software yourself.
+If you are familiar with [Git](https://git-scm.com/) and [scala-cli](https://scala-cli.virtuslab.org/) (or even just any command-line build tool in general), it should not be a problem for you to clone the [repository](https://github.com/MartinHH/CrateToM3U) and just build the software yourself.
